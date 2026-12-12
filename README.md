@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="motion logo"></p>
+
 # motion
+
+> Animation by code — physical, purposeful, and 60fps.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **animation by code** — beautiful, professional, physical. Born from merging the best animation skills found on GitHub (the official GreenSock agent skills included) into one method-first discipline: craft before recipes, recipes before libraries.
 
