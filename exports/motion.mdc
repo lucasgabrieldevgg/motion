@@ -1,7 +1,7 @@
 ---
 description: motion — animation by code, done beautifully and professionally: craft (durations, easing, springs, choreography, slop list) + all web animation stacks (CSS/WAAPI/GSAP/Motion/SVG/Canvas/WebGL/Lottie/Rive) + 30 dual-stack recipes with hard a11y/perf rules. Apply when animating anything on the web, choosing an animation technology, fixing jank or easing, building scroll effects or page transitions, or reviewing motion quality.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # motion (Cursor rules export)
