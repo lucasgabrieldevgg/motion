@@ -30,7 +30,7 @@ Plus a Cursor rules export at `exports/motion.mdc`.
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/motion.git ~/.claude/skills/motion
+git clone https://github.com/lucsdevgg/motion.git ~/.claude/skills/motion
 ```
 
 **Cursor:** copy `exports/motion.mdc` to `.cursor/rules/motion.mdc`.
