@@ -6,7 +6,7 @@ alwaysApply: false
 
 # motion (Cursor rules export)
 
-The condensed form of the `motion` skill — the full skill lives at github.com/lucasgabrieldevgg/motion; this file carries the operating rules.
+The condensed form of the `motion` skill — the full skill lives at github.com/lucsdevgg/motion; this file carries the operating rules.
 
 ## The motion contract
 
@@ -48,4 +48,4 @@ State pair → CSS `transition`. Appear/disappear → `@starting-style` + `allow
 If not, it's not done. Motion ships at *physical and verified* — not at *plausible*.
 
 ---
-Sources & attribution: this export condenses the `motion` skill (github.com/lucasgabrieldevgg/motion), an original synthesis (MIT) merging AThevon/genjutsu (MIT), iart-ai/web-animation-skills (MIT), greensock/gsap-skills (MIT), 199-biotechnologies/motion-dev-animations-skill (MIT), agiwhitelist/auteur (MIT), oil-oil/oil-motion (MIT, driver-taxonomy concept), scriptscrypt/animation-reverse-engineering (unlicensed, method concepts, credited), and frankxai/awesome-motion-design-agent-skills (CC, discovery aid). npm versions live-verified 2026-10-13. Full credits: ATTRIBUTION.md in the repo.
+Sources & attribution: this export condenses the `motion` skill (github.com/lucsdevgg/motion), an original synthesis (MIT) merging AThevon/genjutsu (MIT), iart-ai/web-animation-skills (MIT), greensock/gsap-skills (MIT), 199-biotechnologies/motion-dev-animations-skill (MIT), agiwhitelist/auteur (MIT), oil-oil/oil-motion (MIT, driver-taxonomy concept), scriptscrypt/animation-reverse-engineering (unlicensed, method concepts, credited), and frankxai/awesome-motion-design-agent-skills (CC, discovery aid). npm versions live-verified 2026-10-13. Full credits: ATTRIBUTION.md in the repo.
