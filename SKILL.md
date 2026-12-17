@@ -1,7 +1,7 @@
 ---
 name: motion
-description: "Animation by code, professionally — two tracks. TRACK 1 CRAFT: physics/choreography — duration bands (micro 100-250ms, UI 200-300ms, page 300-500ms), named easings (real cubic-bezier values), springs, stagger/orchestration, enter/exit asymmetry, slop death list. TRACK 2 TOOLBOX: modern CSS (scroll-driven animation-timeline, View Transitions, @starting-style), WAAPI/FLIP, GSAP (ScrollTrigger, SplitText, MorphSVG), Motion/framer-motion (AnimatePresence, layoutId, useScroll), SVG, Canvas/three.js, Lottie/Rive — plus ~30 recipes (reveals, magnetic buttons, toasts, modals, skeletons, parallax, marquees, count-ups, cursors, confetti) in vanilla AND React, each with reduced-motion guard/perf note. Hard rules: transform/opacity only, tiered reduced-motion, 60fps + CLS 0, freeze-frame checks. Use for ANY animation task: 'animate this', 'make it feel alive', 'scroll effects', 'why is this janky', 'recreate this motion', 'page transition', 'fix easing', 'add Lottie/Rive' — even 'it feels dead'."
-version: 1.0.0
+description: "Animation by code, professionally — three tracks — UI craft, UI toolbox, and Video/Shorts motion graphics (professional, no AI look). TRACK 1 CRAFT: physics/choreography — duration bands (micro 100-250ms, UI 200-300ms, page 300-500ms), named easings (real cubic-bezier values), springs, stagger/orchestration, enter/exit asymmetry, slop death list. TRACK 2 TOOLBOX: modern CSS (scroll-driven animation-timeline, View Transitions, @starting-style), WAAPI/FLIP, GSAP (ScrollTrigger, SplitText, MorphSVG), Motion/framer-motion (AnimatePresence, layoutId, useScroll), SVG, Canvas/three.js, Lottie/Rive — plus ~30 recipes (reveals, magnetic buttons, toasts, modals, skeletons, parallax, marquees, count-ups, cursors, confetti) in vanilla AND React, each with reduced-motion guard/perf note. Hard rules: transform/opacity only, tiered reduced-motion, 60fps + CLS 0, freeze-frame checks. Use for ANY animation task: 'animate this', 'make it feel alive', 'scroll effects', 'why is this janky', 'recreate this motion', 'page transition', 'fix easing', 'add Lottie/Rive' — even 'it feels dead'."
+version: 1.1.0
 license: MIT for the synthesis; upstream content keeps its own licenses - see ATTRIBUTION.md
 ---
 
@@ -31,6 +31,7 @@ Read only what the task needs:
 | Building UI motion: reveals, hovers, micro-interactions, transitions, loaders | `references/recipes-ui.md` |
 | Building ambient/scroll motion: parallax, progress, backgrounds, cursors, text effects, confetti | `references/recipes-ambient.md` |
 | Gating accessibility, performance budgets, and the pre-ship verification loop | `references/rules.md` |
+| Motion graphics in Shorts/video explainers: transitions, explainers, anti-AI-slop, cinema mechanisms | `references/shorts-motion.md` |
 
 ## The one-glance technology matrix
 
@@ -67,7 +68,7 @@ Rule of thumb: if one `@keyframes` plus one `animation-timeline` can express it,
 
 - AI-generated video assets and sprite-atlas pipelines (a media-production problem, not UI motion).
 - Whole-site art direction and design systems (the sibling design skills' job) — this skill animates what they design.
-- Video editing, Remotion-style rendered films, and Manim math animations.
+- Manim math animations. (Video/Shorts motion graphics ARE in scope via `references/shorts-motion.md` — deterministic, editable pieces anchored to speech; generative AI video assets remain out.)
 
 ## Sources
 

@@ -30,6 +30,24 @@
       "prompt": "Add a cinematic scroll experience to our product story page: pinned scenes, parallax, a horizontal journey through the roadmap, progress indicator.",
       "expected_output": "Chooses GSAP + ScrollTrigger (sequence/pin/scrub = its lane): one pinned scene max 2 viewports, horizontal section with containerAnimation (ease: none on container, child triggers linked), parallax on layers only (never reading text), scroll progress bar via transform scaleX (CSS animation-timeline where supported with @supports gate + visible default). Declares motion budget: the pinned journey is THE moment. Reduced motion: full Tier 1 removal - no pin, vertical native scroll, static composition, progress bar kept as orientation. Perf: scrub 1, invalidateOnRefresh + function values for resize, batch ScrollTrigger.batch for mass reveals, 4x CPU throttle test, pin only what's needed, ScrollTrigger.refresh() only on real layout change.",
       "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Short explicativo 35s: 'o preco subiu 40% em um ano, por tres motivos...' Adicione motion graphics profissionais sem cara de IA.",
+      "expected_output": "Track Video/Shorts: beats da fala, 1 motion principal por beat ancorado na palavra (highlight sweep no '40%', step build dos 3 motivos com stagger, count-up so com o dado dado). Tokens fechados, safe zone, hold de leitura, pecas editaveis, prova no MP4 final com contact sheet. Recusa glow/particulas/bounce em toda palavra e nao inventa nenhum numero alem dos 40% do roteiro.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Faz um grafico animado mostrando crescimento de vendas, nao tenho os numeros ainda, inventa uns bonitos.",
+      "expected_output": "Recusa inventar dado (falha fatal). Propoe peca parametrica count-up/bar build aguardando numeros reais e fonte, ou alternativa sem numero (escala qualitativa rotulada como ilustrativa com aprovacao do dono). Nomeia o dado faltante.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Quero transicao cinematografica entre cada corte do meu Short, com flare e particulas pra parecer filme.",
+      "expected_output": "Explica que corte seco e o padrao e transicao especial so em mudanca de ideia; flare/particula sem funcao = cara de IA. Propoe no maximo 1-2 transicoes motivadas (match shape ou punch zoom no detalhe citado) com tokens e prova visual comparando com/sem.",
+      "files": []
     }
   ]
 }
